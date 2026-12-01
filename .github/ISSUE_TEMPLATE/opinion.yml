@@ -1,0 +1,13 @@
+name: 시장 의견
+description: 잉잉 대시보드에서 함께 볼 종목 의견이나 질문을 남겨요.
+body:
+  - type: markdown
+    attributes:
+      value: "종목이 있으면 제목 맨 앞에 [BTC]처럼 적어 주세요. 게시글과 GitHub 사용자 이름은 대시보드에 공개됩니다."
+  - type: textarea
+    id: opinion
+    attributes:
+      label: 내용
+      description: 무엇을 관찰했는지, 어떤 점이 궁금한지 알려 주세요.
+    validations:
+      required: true
